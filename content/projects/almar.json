@@ -1,13 +1,6 @@
 {
-  "slug": "aurelian-almar",
+  "slug": "almar",
   "status": "published",
-  "developer": {
-    "name": "Aurelian Development",
-    "contact": {
-      "phone": "+968 777 66 0 99",
-      "email": "sales@aureliandevelopment.com"
-    }
-  },
   "location": "muscat",
   "location_note": "Al Mouj Muscat – marina sektor",
   "type": "apartment",
@@ -601,7 +594,7 @@
     "as_of": "2026-10-22"
   },
   "payment_plan": {
-    "summary": "10 % při podpisu SPA, 7× 9 % dle postupu výstavby, 36 % při předání",
+    "summary": "10 % při podpisu kupní smlouvy, 7× 9 % dle postupu výstavby, 36 % při předání",
     "construction_start": "2027-01",
     "milestones": [
       {
@@ -648,101 +641,101 @@
   },
   "images": [
     {
-      "src": "/projects/aurelian-almar/01.jpg",
+      "src": "/projects/almar/01.jpg",
       "alt": "Budova Almar a pláž při západu slunce (vizualizace)"
     },
     {
-      "src": "/projects/aurelian-almar/02.jpg",
+      "src": "/projects/almar/02.jpg",
       "alt": "Bazén s palmami (vizualizace)"
     },
     {
-      "src": "/projects/aurelian-almar/03.jpg",
+      "src": "/projects/almar/03.jpg",
       "alt": "Budova od strany vody (vizualizace)"
     },
     {
-      "src": "/projects/aurelian-almar/04.jpg",
+      "src": "/projects/almar/04.jpg",
       "alt": "Bazén při západu slunce (vizualizace)"
     },
     {
-      "src": "/projects/aurelian-almar/05.jpg",
+      "src": "/projects/almar/05.jpg",
       "alt": "Terasa s výhledem na moře (vizualizace)"
     },
     {
-      "src": "/projects/aurelian-almar/06.jpg",
+      "src": "/projects/almar/06.jpg",
       "alt": "Ložnice 1BR – typ A1 (vizualizace)"
     },
     {
-      "src": "/projects/aurelian-almar/07.jpg",
+      "src": "/projects/almar/07.jpg",
       "alt": "Obývací část – typ B5 (vizualizace)"
     },
     {
-      "src": "/projects/aurelian-almar/08.jpg",
+      "src": "/projects/almar/08.jpg",
       "alt": "Obývací pokoj 2,5BR duplex (vizualizace)"
     },
     {
-      "src": "/projects/aurelian-almar/09.jpg",
+      "src": "/projects/almar/09.jpg",
       "alt": "Obývací pokoj 3BR – typ C4 (vizualizace)"
     },
     {
-      "src": "/projects/aurelian-almar/10.jpg",
+      "src": "/projects/almar/10.jpg",
       "alt": "Obývací pokoj – typ D2 (vizualizace)"
     },
     {
-      "src": "/projects/aurelian-almar/11.jpg",
+      "src": "/projects/almar/11.jpg",
       "alt": "Lobby (vizualizace)"
     },
     {
-      "src": "/projects/aurelian-almar/12.jpg",
+      "src": "/projects/almar/12.jpg",
       "alt": "Jóga studio (vizualizace)"
     }
   ],
   "i18n": {
     "cs": {
-      "title": "Aurelian Almar",
+      "title": "Almar",
       "summary": "176 rezidencí v marina sektoru Al Mouj Muscat, výstavba od ledna 2027, předání Q2 2029.",
-      "description": "Almar od developera Aurelian Development je rezidenční budova (suterén, přízemí, 10 pater a střecha) s 176 rezidencemi: byty 1+kk až 3 ložnice, dvoupatrové Sunset House s vlastní zahradou a penthousy. Rezidence mají výhled na moře, bazén nebo komunitu a 1–2 parkovací místa. Ceny v nabídce vycházejí z předprodejního ceníku developera z 22. 10. 2026.",
+      "description": "Almar je rezidenční budova (suterén, přízemí, 10 pater a střecha) s 176 rezidencemi: byty 1+kk až 3 ložnice, dvoupatrové Sunset House s vlastní zahradou a penthousy. Rezidence mají výhled na moře, bazén nebo komunitu a 1–2 parkovací místa. Ceny v nabídce vycházejí z předprodejního ceníku developera z 22. 10. 2026.",
       "highlights": [
         "176 rezidencí: 1 BR, 2 BR, 2,5 BR, 3 BR, Sunset House a penthousy",
         "Marina sektor komunity Al Mouj Muscat",
         "Společné zázemí: bazén, zahrady, lobby, business lounge, dětský koutek, jóga studio",
         "Výhled na moře, bazén nebo komunitu podle jednotky",
-        "Platební plán vázaný na postup výstavby: 10 % při podpisu SPA, 36 % při předání"
+        "Platební plán vázaný na postup výstavby: 10 % při podpisu kupní smlouvy, 36 % při předání"
       ]
     },
     "en": {
-      "title": "Aurelian Almar",
+      "title": "Almar",
       "summary": "176 residences in the marina sector of Al Mouj Muscat; works start January 2027, handover Q2 2029.",
-      "description": "Almar by Aurelian Development is a residential building (basement, ground floor, 10 floors and roof) with 176 residences: 1- to 3-bedroom apartments, two-level Sunset Houses with private gardens, and penthouses. Residences face the sea, the pool or the community and come with 1–2 parking spaces. Prices shown are from the developer's pre-launch price list dated 22 October 2026.",
+      "description": "Almar is a residential building (basement, ground floor, 10 floors and roof) with 176 residences: 1- to 3-bedroom apartments, two-level Sunset Houses with private gardens, and penthouses. Residences face the sea, the pool or the community and come with 1–2 parking spaces. Prices shown are from the developer's pre-launch price list dated 22 October 2026.",
       "highlights": [
         "176 residences: 1 BR, 2 BR, 2.5 BR, 3 BR, Sunset Houses and penthouses",
         "Marina sector of the Al Mouj Muscat community",
         "Shared facilities: pool, gardens, lobby, business lounge, kids' play room, yoga studio",
         "Sea, pool or community views depending on the unit",
-        "Payment plan tied to construction progress: 10% on signing the SPA, 36% at handover"
+        "Payment plan tied to construction progress: 10% on signing the purchase agreement, 36% at handover"
       ]
     },
     "de": {
-      "title": "Aurelian Almar",
+      "title": "Almar",
       "summary": "176 Residenzen im Marina-Bereich von Al Mouj Muscat; Baubeginn Januar 2027, Übergabe Q2 2029.",
-      "description": "Almar von Aurelian Development ist ein Wohngebäude (Untergeschoss, Erdgeschoss, 10 Etagen und Dach) mit 176 Residenzen: Apartments mit 1 bis 3 Schlafzimmern, zweigeschossige Sunset Houses mit eigenem Garten und Penthouses. Die Residenzen haben Blick aufs Meer, den Pool oder die Wohnanlage und 1–2 Stellplätze. Die angezeigten Preise stammen aus der Pre-Launch-Preisliste des Bauträgers vom 22. Oktober 2026.",
+      "description": "Almar ist ein Wohngebäude (Untergeschoss, Erdgeschoss, 10 Etagen und Dach) mit 176 Residenzen: Apartments mit 1 bis 3 Schlafzimmern, zweigeschossige Sunset Houses mit eigenem Garten und Penthouses. Die Residenzen haben Blick aufs Meer, den Pool oder die Wohnanlage und 1–2 Stellplätze. Die angezeigten Preise stammen aus der Pre-Launch-Preisliste des Bauträgers vom 22. Oktober 2026.",
       "highlights": [
         "176 Residenzen: 1 BR, 2 BR, 2,5 BR, 3 BR, Sunset Houses und Penthouses",
         "Marina-Bereich der Anlage Al Mouj Muscat",
         "Gemeinschaftsflächen: Pool, Gärten, Lobby, Business Lounge, Kinderspielraum, Yogastudio",
         "Meer-, Pool- oder Anlagenblick je nach Einheit",
-        "Zahlungsplan nach Baufortschritt: 10 % bei Unterzeichnung des SPA, 36 % bei Übergabe"
+        "Zahlungsplan nach Baufortschritt: 10 % bei Unterzeichnung des Kaufvertrags, 36 % bei Übergabe"
       ]
     },
     "pl": {
-      "title": "Aurelian Almar",
+      "title": "Almar",
       "summary": "176 apartamentów w sektorze marina w Al Mouj Muscat; start prac w styczniu 2027, przekazanie w II kw. 2029.",
-      "description": "Almar dewelopera Aurelian Development to budynek mieszkalny (kondygnacja podziemna, parter, 10 pięter i dach) ze 176 apartamentami: mieszkania od 1 do 3 sypialni, dwupoziomowe Sunset House z własnym ogrodem oraz penthouse'y. Apartamenty mają widok na morze, basen lub osiedle oraz 1–2 miejsca parkingowe. Ceny pochodzą z cennika przedsprzedażowego dewelopera z 22 października 2026 r.",
+      "description": "Almar to budynek mieszkalny (kondygnacja podziemna, parter, 10 pięter i dach) ze 176 apartamentami: mieszkania od 1 do 3 sypialni, dwupoziomowe Sunset House z własnym ogrodem oraz penthouse'y. Apartamenty mają widok na morze, basen lub osiedle oraz 1–2 miejsca parkingowe. Ceny pochodzą z cennika przedsprzedażowego dewelopera z 22 października 2026 r.",
       "highlights": [
         "176 apartamentów: 1 BR, 2 BR, 2,5 BR, 3 BR, Sunset House i penthouse'y",
         "Sektor marina osiedla Al Mouj Muscat",
         "Części wspólne: basen, ogrody, lobby, business lounge, sala zabaw, studio jogi",
         "Widok na morze, basen lub osiedle zależnie od lokalu",
-        "Plan płatności powiązany z postępem budowy: 10 % przy podpisaniu SPA, 36 % przy przekazaniu"
+        "Plan płatności powiązany z postępem budowy: 10 % przy podpisaniu umowy sprzedaży, 36 % przy przekazaniu"
       ]
     }
   }

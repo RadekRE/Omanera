@@ -34,7 +34,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ locale
     {p.fictional && <p className="muted">Ukázková data / sample data – fiktivní projekt.</p>}
     <p>{l.description}</p>
     <ul>{l.highlights.map((h) => <li key={h}>{h}</li>)}</ul>
-    <p className="muted">{t("location")}: {p.location_note ?? p.location} · {t("developer")}: {p.developer.name} · {t(`stage.${p.stage}`)} · {t("completion")} {p.completion}</p>
+    <p className="muted">{t("location")}: {p.location_note ?? p.location} · {t(`stage.${p.stage}`)} · {t("completion")} {p.completion}</p>
     <h2>{t("units")}</h2>
     <table><thead><tr><th></th><th>{t("area")}</th><th>{t("from")}</th><th>{t("available")}</th></tr></thead>
       <tbody>{p.units.map((u) => <tr key={u.name}><td>{u.name}</td><td>{fmt(u.area_m2)}{u.area_max_m2 && u.area_max_m2 !== u.area_m2 ? `–${fmt(u.area_max_m2)}` : ""} m²</td><td>{fmt(u.price_from)} {p.currency}</td><td>{u.available}</td></tr>)}</tbody></table>
@@ -56,7 +56,6 @@ export default async function ProjectPage({ params }: { params: Promise<{ locale
       <p className="muted">{p.payment_plan.construction_start && t("constructionStart", { date: p.payment_plan.construction_start })} {t("paymentNote")}</p>
     </>}
     {p.estimate.rental_yield_pct != null && <p className="card"><strong>{t("estimate")}:</strong> {p.estimate.rental_yield_pct} % ({p.estimate.source}, {p.estimate.as_of}). {(await getTranslations())("disclaimer")}</p>}
-    {p.developer.contact && <p className="muted">{t("contact")}: {p.developer.name}{p.developer.contact.phone ? ` · ${p.developer.contact.phone}` : ""}{p.developer.contact.email ? ` · ${p.developer.contact.email}` : ""}</p>}
     <p><Link className="btn" href={{ pathname: "/chat", query: { project: p.slug } }}>{t("askAi")}</Link> <Link className="btn alt" href="/about">{t("inquiry")}</Link></p>
   </article>);
 }
