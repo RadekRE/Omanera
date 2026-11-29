@@ -3,15 +3,19 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { getProject, getProjects } from "@/lib/projects";
+import AlmarListing from "@/components/listing/AlmarListing";
+import { listingCopy } from "@/lib/listing-copy";
 type L = "cs" | "de" | "en" | "pl";
 export const generateStaticParams = () => getProjects().flatMap((p) => ["cs", "de", "en", "pl"].map((locale) => ({ locale, slug: p.slug })));
 export async function generateMetadata({ params }: { params: Promise<{ locale: L; slug: string }> }) {
   const { locale, slug } = await params; const p = getProject(slug); if (!p) return {};
+  if (slug === "almar") { const c = listingCopy(locale); return { title: c.metaTitle, description: c.metaDesc }; }
   return { title: p.i18n[locale].title, description: p.i18n[locale].summary };
 }
 export default async function ProjectPage({ params }: { params: Promise<{ locale: L; slug: string }> }) {
   const { locale, slug } = await params; setRequestLocale(locale);
   const p = getProject(slug); if (!p) notFound();
+  if (p.slug === "almar") { const { price_list: _a, i18n: _b, location_note: _c, ...pub } = p; return <AlmarListing p={pub} locale={locale} />; }
   const t = await getTranslations("project"); const l = p.i18n[locale];
   const fmt = (n: number) => n.toLocaleString(locale, { maximumFractionDigits: 2 });
   const gallery = p.images.map((i) => (typeof i === "string" ? { src: i, alt: l.title } : i));

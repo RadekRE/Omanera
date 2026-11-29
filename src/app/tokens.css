@@ -20,4 +20,16 @@
   --space-5: 40px;
   --space-6: 64px;
   --shadow-card: 0 4px 20px rgba(30,42,47,.08);
+  --ox-ink: #1D1B3A;
+  --ox-ink-deep: #14132B;
+  --ox-paper: #EDEEEC;
+  --ox-paper2: #F6F6F4;
+  --ox-brass: #B8893B;
+  --ox-brass-d: #8D6624;
+  --ox-brass-hi: #C99A4A;
+  --ox-lapis: #2F4B8A;
+  --ox-lapis-hi: #6F89C6;
+  --ox-mist: #BFD2D0;
+  --ox-mute: #5B5A70;
+  --ox-soft: #C9C8DC;
 }
