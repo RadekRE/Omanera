@@ -1,0 +1,742 @@
+{
+  "slug": "almar",
+  "status": "published",
+  "location": "muscat",
+  "location_note": "Maskat – pobřežní marina",
+  "type": "apartment",
+  "stage": "planned",
+  "completion": "2029-Q2",
+  "currency": "OMR",
+  "vat_pct": 5,
+  "units": [
+    {
+      "name": "1 BR",
+      "area_m2": 77.75,
+      "area_max_m2": 84.0,
+      "price_from": 106952.5,
+      "available": 12
+    },
+    {
+      "name": "2 BR",
+      "area_m2": 123.11,
+      "area_max_m2": 145.18,
+      "price_from": 173217.4,
+      "available": 21
+    },
+    {
+      "name": "2 BR + study",
+      "area_m2": 152.14,
+      "area_max_m2": 152.14,
+      "price_from": 239630.0,
+      "available": 1
+    },
+    {
+      "name": "3 BR",
+      "area_m2": 218.65,
+      "area_max_m2": 218.65,
+      "price_from": 351932.0,
+      "available": 1
+    },
+    {
+      "name": "Sunset House",
+      "area_m2": 199.61,
+      "area_max_m2": 199.61,
+      "price_from": 482063.0,
+      "available": 1
+    }
+  ],
+  "price_list": [
+    {
+      "unit": "222",
+      "type": "A1",
+      "floor": "2",
+      "bedrooms": "1 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.2,
+      "garden_m2": null,
+      "gsa_m2": 77.75,
+      "price_net": 99131.0,
+      "vat": 4960.0,
+      "price_total": 104091.25,
+      "upfront_only": true
+    },
+    {
+      "unit": "235",
+      "type": "A1",
+      "floor": "2",
+      "bedrooms": "1 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.2,
+      "garden_m2": null,
+      "gsa_m2": 77.75,
+      "price_net": 99131.0,
+      "vat": 4960.0,
+      "price_total": 104091.25,
+      "upfront_only": true
+    },
+    {
+      "unit": "314",
+      "type": "A1",
+      "floor": "3",
+      "bedrooms": "1 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.2,
+      "garden_m2": null,
+      "gsa_m2": 77.75,
+      "price_net": 101853.0,
+      "vat": 5100.0,
+      "price_total": 106952.5,
+      "upfront_only": false
+    },
+    {
+      "unit": "324",
+      "type": "A1",
+      "floor": "3",
+      "bedrooms": "1 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.2,
+      "garden_m2": null,
+      "gsa_m2": 77.75,
+      "price_net": 104185.0,
+      "vat": 5210.0,
+      "price_total": 109395.0,
+      "upfront_only": false
+    },
+    {
+      "unit": "424",
+      "type": "A1",
+      "floor": "4",
+      "bedrooms": "1 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.2,
+      "garden_m2": null,
+      "gsa_m2": 77.75,
+      "price_net": 106518.0,
+      "vat": 5330.0,
+      "price_total": 111847.5,
+      "upfront_only": false
+    },
+    {
+      "unit": "234",
+      "type": "A1",
+      "floor": "2",
+      "bedrooms": "1 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.2,
+      "garden_m2": null,
+      "gsa_m2": 77.75,
+      "price_net": 110405.0,
+      "vat": 5530.0,
+      "price_total": 115935.0,
+      "upfront_only": false
+    },
+    {
+      "unit": "334",
+      "type": "A1",
+      "floor": "3",
+      "bedrooms": "1 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.2,
+      "garden_m2": null,
+      "gsa_m2": 77.75,
+      "price_net": 112738.0,
+      "vat": 5640.0,
+      "price_total": 118377.5,
+      "upfront_only": false
+    },
+    {
+      "unit": "425",
+      "type": "A1",
+      "floor": "4",
+      "bedrooms": "1 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.2,
+      "garden_m2": null,
+      "gsa_m2": 77.75,
+      "price_net": 115070.0,
+      "vat": 5760.0,
+      "price_total": 120830.0,
+      "upfront_only": false
+    },
+    {
+      "unit": "436",
+      "type": "A1",
+      "floor": "4",
+      "bedrooms": "1 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.2,
+      "garden_m2": null,
+      "gsa_m2": 77.75,
+      "price_net": 115070.0,
+      "vat": 5760.0,
+      "price_total": 120830.0,
+      "upfront_only": false
+    },
+    {
+      "unit": "422",
+      "type": "A1",
+      "floor": "4",
+      "bedrooms": "1 BR",
+      "view": "Sea / Pool",
+      "terrace_m2": null,
+      "balcony_m2": 6.2,
+      "garden_m2": null,
+      "gsa_m2": 77.75,
+      "price_net": 120513.0,
+      "vat": 6030.0,
+      "price_total": 126542.5,
+      "upfront_only": false
+    },
+    {
+      "unit": "240",
+      "type": "A1P",
+      "floor": "2",
+      "bedrooms": "1 BR",
+      "view": "Sea / Pool",
+      "terrace_m2": null,
+      "balcony_m2": 6.2,
+      "garden_m2": 6.25,
+      "gsa_m2": 84.0,
+      "price_net": 121800.0,
+      "vat": 6090.0,
+      "price_total": 127890.0,
+      "upfront_only": false
+    },
+    {
+      "unit": "340",
+      "type": "A1",
+      "floor": "3",
+      "bedrooms": "1 BR",
+      "view": "Sea",
+      "terrace_m2": null,
+      "balcony_m2": 6.2,
+      "garden_m2": null,
+      "gsa_m2": 77.75,
+      "price_net": 122845.0,
+      "vat": 6150.0,
+      "price_total": 128995.0,
+      "upfront_only": false
+    },
+    {
+      "unit": "215",
+      "type": "B1",
+      "floor": "2",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.98,
+      "garden_m2": null,
+      "gsa_m2": 123.11,
+      "price_net": 164967.0,
+      "vat": 8250.0,
+      "price_total": 173217.4,
+      "upfront_only": false
+    },
+    {
+      "unit": "216",
+      "type": "B1",
+      "floor": "2",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.98,
+      "garden_m2": null,
+      "gsa_m2": 123.11,
+      "price_net": 164967.0,
+      "vat": 8250.0,
+      "price_total": 173217.4,
+      "upfront_only": false
+    },
+    {
+      "unit": "413",
+      "type": "B1",
+      "floor": "4",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.98,
+      "garden_m2": null,
+      "gsa_m2": 123.11,
+      "price_net": 171123.0,
+      "vat": 8560.0,
+      "price_total": 179682.9,
+      "upfront_only": false
+    },
+    {
+      "unit": "434",
+      "type": "B1",
+      "floor": "4",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.98,
+      "garden_m2": null,
+      "gsa_m2": 123.11,
+      "price_net": 171123.0,
+      "vat": 8560.0,
+      "price_total": 179682.9,
+      "upfront_only": false
+    },
+    {
+      "unit": "217",
+      "type": "B1C",
+      "floor": "2",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.98,
+      "garden_m2": null,
+      "gsa_m2": 127.91,
+      "price_net": 171399.0,
+      "vat": 8570.0,
+      "price_total": 179969.4,
+      "upfront_only": false
+    },
+    {
+      "unit": "415",
+      "type": "B1C",
+      "floor": "4",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.98,
+      "garden_m2": null,
+      "gsa_m2": 127.91,
+      "price_net": 177795.0,
+      "vat": 8890.0,
+      "price_total": 186684.9,
+      "upfront_only": false
+    },
+    {
+      "unit": "315",
+      "type": "B1",
+      "floor": "3",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.98,
+      "garden_m2": null,
+      "gsa_m2": 123.11,
+      "price_net": 178510.0,
+      "vat": 8930.0,
+      "price_total": 187439.5,
+      "upfront_only": false
+    },
+    {
+      "unit": "316",
+      "type": "B1",
+      "floor": "3",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.98,
+      "garden_m2": null,
+      "gsa_m2": 123.11,
+      "price_net": 178510.0,
+      "vat": 8930.0,
+      "price_total": 187439.5,
+      "upfront_only": false
+    },
+    {
+      "unit": "233",
+      "type": "B1C",
+      "floor": "2",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.98,
+      "garden_m2": null,
+      "gsa_m2": 127.91,
+      "price_net": 180353.0,
+      "vat": 9020.0,
+      "price_total": 189373.1,
+      "upfront_only": false
+    },
+    {
+      "unit": "221",
+      "type": "B2",
+      "floor": "2",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": null,
+      "garden_m2": null,
+      "gsa_m2": 134.73,
+      "price_net": 181886.0,
+      "vat": 9100.0,
+      "price_total": 190985.5,
+      "upfront_only": false
+    },
+    {
+      "unit": "224",
+      "type": "B2",
+      "floor": "2",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": null,
+      "garden_m2": null,
+      "gsa_m2": 134.73,
+      "price_net": 181886.0,
+      "vat": 9100.0,
+      "price_total": 190985.5,
+      "upfront_only": false
+    },
+    {
+      "unit": "317",
+      "type": "B1C",
+      "floor": "3",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.98,
+      "garden_m2": null,
+      "gsa_m2": 127.91,
+      "price_net": 185470.0,
+      "vat": 9280.0,
+      "price_total": 194749.5,
+      "upfront_only": false
+    },
+    {
+      "unit": "333",
+      "type": "B1C",
+      "floor": "3",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.98,
+      "garden_m2": null,
+      "gsa_m2": 127.91,
+      "price_net": 185470.0,
+      "vat": 9280.0,
+      "price_total": 194749.5,
+      "upfront_only": false
+    },
+    {
+      "unit": "433",
+      "type": "B1C",
+      "floor": "4",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 6.98,
+      "garden_m2": null,
+      "gsa_m2": 127.91,
+      "price_net": 193144.0,
+      "vat": 9660.0,
+      "price_total": 202804.1,
+      "upfront_only": false
+    },
+    {
+      "unit": "331",
+      "type": "B1B",
+      "floor": "3",
+      "bedrooms": "2 BR",
+      "view": "Sea / Pool",
+      "terrace_m2": null,
+      "balcony_m2": 6.87,
+      "garden_m2": null,
+      "gsa_m2": 127.8,
+      "price_net": 199368.0,
+      "vat": 9970.0,
+      "price_total": 209338.0,
+      "upfront_only": false
+    },
+    {
+      "unit": "417",
+      "type": "B1B",
+      "floor": "4",
+      "bedrooms": "2 BR",
+      "view": "Sea / Pool",
+      "terrace_m2": null,
+      "balcony_m2": 6.87,
+      "garden_m2": null,
+      "gsa_m2": 127.8,
+      "price_net": 204480.0,
+      "vat": 10230.0,
+      "price_total": 214710.0,
+      "upfront_only": false
+    },
+    {
+      "unit": "416",
+      "type": "B1A",
+      "floor": "4",
+      "bedrooms": "2 BR",
+      "view": "Sea / Pool",
+      "terrace_m2": null,
+      "balcony_m2": 6.98,
+      "garden_m2": null,
+      "gsa_m2": 127.91,
+      "price_net": 204656.0,
+      "vat": 10240.0,
+      "price_total": 214896.0,
+      "upfront_only": false
+    },
+    {
+      "unit": "423",
+      "type": "B2",
+      "floor": "4",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 10.45,
+      "garden_m2": null,
+      "gsa_m2": 145.18,
+      "price_net": 204704.0,
+      "vat": 10240.0,
+      "price_total": 214943.8,
+      "upfront_only": false
+    },
+    {
+      "unit": "426",
+      "type": "B2",
+      "floor": "4",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 10.45,
+      "garden_m2": null,
+      "gsa_m2": 145.18,
+      "price_net": 204704.0,
+      "vat": 10240.0,
+      "price_total": 214943.8,
+      "upfront_only": false
+    },
+    {
+      "unit": "323",
+      "type": "B2",
+      "floor": "3",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 10.45,
+      "garden_m2": null,
+      "gsa_m2": 145.18,
+      "price_net": 217770.0,
+      "vat": 10890.0,
+      "price_total": 228660.0,
+      "upfront_only": false
+    },
+    {
+      "unit": "326",
+      "type": "B2",
+      "floor": "3",
+      "bedrooms": "2 BR",
+      "view": "Community",
+      "terrace_m2": null,
+      "balcony_m2": 10.45,
+      "garden_m2": null,
+      "gsa_m2": 145.18,
+      "price_net": 217770.0,
+      "vat": 10890.0,
+      "price_total": 228660.0,
+      "upfront_only": false
+    },
+    {
+      "unit": "213",
+      "type": "B4P3",
+      "floor": "2",
+      "bedrooms": "2 BR + study",
+      "view": "Sea",
+      "terrace_m2": null,
+      "balcony_m2": 7.49,
+      "garden_m2": 17.63,
+      "gsa_m2": 152.14,
+      "price_net": 228210.0,
+      "vat": 11420.0,
+      "price_total": 239630.0,
+      "upfront_only": false
+    },
+    {
+      "unit": "412",
+      "type": "C2",
+      "floor": "4",
+      "bedrooms": "3 BR",
+      "view": "Sea / Community",
+      "terrace_m2": 42.98,
+      "balcony_m2": 7.18,
+      "garden_m2": null,
+      "gsa_m2": 218.65,
+      "price_net": 335172.0,
+      "vat": 16760.0,
+      "price_total": 351932.0,
+      "upfront_only": false
+    },
+    {
+      "unit": "102",
+      "type": "Sunset House",
+      "floor": "0/1",
+      "bedrooms": "2 BR + study",
+      "view": "Sea",
+      "terrace_m2": null,
+      "balcony_m2": 8.89,
+      "garden_m2": 32.4,
+      "gsa_m2": 199.61,
+      "price_net": 459103.0,
+      "vat": 22960.0,
+      "price_total": 482063.0,
+      "upfront_only": false
+    }
+  ],
+  "price_list_date": "2026-10-22",
+  "estimate": {
+    "rental_yield_pct": null,
+    "source": "developer",
+    "as_of": "2026-10-22"
+  },
+  "payment_plan": {
+    "summary": "10 % při podpisu kupní smlouvy, 7× 9 % dle postupu výstavby, 36 % při předání",
+    "construction_start": "2027-01",
+    "milestones": [
+      {
+        "pct": 10,
+        "key": "spa",
+        "date": "Upon signing"
+      },
+      {
+        "pct": 9,
+        "key": "piling",
+        "date": "Q2 2027"
+      },
+      {
+        "pct": 9,
+        "key": "substructure",
+        "date": "Q3 2027"
+      },
+      {
+        "pct": 9,
+        "key": "podium",
+        "date": "Q4 2027"
+      },
+      {
+        "pct": 9,
+        "key": "slab5",
+        "date": "Q1 2028"
+      },
+      {
+        "pct": 9,
+        "key": "roof",
+        "date": "Q3 2028"
+      },
+      {
+        "pct": 9,
+        "key": "facade",
+        "date": "Q4 2028"
+      },
+      {
+        "pct": 36,
+        "key": "handover",
+        "date": "Q2 2029"
+      }
+    ]
+  },
+  "images": [
+    {
+      "src": "/projects/almar/01.jpg",
+      "alt": "Budova Almar a pláž při západu slunce (vizualizace)"
+    },
+    {
+      "src": "/projects/almar/02.jpg",
+      "alt": "Bazén s palmami (vizualizace)"
+    },
+    {
+      "src": "/projects/almar/03.jpg",
+      "alt": "Budova od strany vody (vizualizace)"
+    },
+    {
+      "src": "/projects/almar/04.jpg",
+      "alt": "Bazén při západu slunce (vizualizace)"
+    },
+    {
+      "src": "/projects/almar/05.jpg",
+      "alt": "Terasa s výhledem na moře (vizualizace)"
+    },
+    {
+      "src": "/projects/almar/06.jpg",
+      "alt": "Ložnice 1BR – typ A1 (vizualizace)"
+    },
+    {
+      "src": "/projects/almar/07.jpg",
+      "alt": "Obývací část – typ B5 (vizualizace)"
+    },
+    {
+      "src": "/projects/almar/08.jpg",
+      "alt": "Obývací pokoj 2,5BR duplex (vizualizace)"
+    },
+    {
+      "src": "/projects/almar/09.jpg",
+      "alt": "Obývací pokoj 3BR – typ C4 (vizualizace)"
+    },
+    {
+      "src": "/projects/almar/10.jpg",
+      "alt": "Obývací pokoj – typ D2 (vizualizace)"
+    },
+    {
+      "src": "/projects/almar/11.jpg",
+      "alt": "Lobby (vizualizace)"
+    },
+    {
+      "src": "/projects/almar/12.jpg",
+      "alt": "Jóga studio (vizualizace)"
+    }
+  ],
+  "i18n": {
+    "cs": {
+      "title": "Almar",
+      "summary": "176 rezidencí v pobřežní marině v Maskatu, výstavba od ledna 2027, předání Q2 2029.",
+      "description": "Almar je rezidenční budova (suterén, přízemí, 10 pater a střecha) s 176 rezidencemi: byty 1+kk až 3 ložnice, dvoupatrové Sunset House s vlastní zahradou a penthousy. Rezidence mají výhled na moře, bazén nebo komunitu a 1–2 parkovací místa. Ceny v nabídce vycházejí z předprodejního ceníku developera z 22. 10. 2026.",
+      "highlights": [
+        "176 rezidencí: 1 BR, 2 BR, 2,5 BR, 3 BR, Sunset House a penthousy",
+        "Pobřežní marina v Maskatu",
+        "Společné zázemí: bazén, zahrady, lobby, business lounge, dětský koutek, jóga studio",
+        "Výhled na moře, bazén nebo komunitu podle jednotky",
+        "Platební plán vázaný na postup výstavby: 10 % při podpisu kupní smlouvy, 36 % při předání"
+      ]
+    },
+    "en": {
+      "title": "Almar",
+      "summary": "176 residences in a coastal marina in Muscat; works start January 2027, handover Q2 2029.",
+      "description": "Almar is a residential building (basement, ground floor, 10 floors and roof) with 176 residences: 1- to 3-bedroom apartments, two-level Sunset Houses with private gardens, and penthouses. Residences face the sea, the pool or the community and come with 1–2 parking spaces. Prices shown are from the developer's pre-launch price list dated 22 October 2026.",
+      "highlights": [
+        "176 residences: 1 BR, 2 BR, 2.5 BR, 3 BR, Sunset Houses and penthouses",
+        "Coastal marina community in Muscat",
+        "Shared facilities: pool, gardens, lobby, business lounge, kids' play room, yoga studio",
+        "Sea, pool or community views depending on the unit",
+        "Payment plan tied to construction progress: 10% on signing the purchase agreement, 36% at handover"
+      ]
+    },
+    "de": {
+      "title": "Almar",
+      "summary": "176 Residenzen in einer Küsten-Marina in Maskat; Baubeginn Januar 2027, Übergabe Q2 2029.",
+      "description": "Almar ist ein Wohngebäude (Untergeschoss, Erdgeschoss, 10 Etagen und Dach) mit 176 Residenzen: Apartments mit 1 bis 3 Schlafzimmern, zweigeschossige Sunset Houses mit eigenem Garten und Penthouses. Die Residenzen haben Blick aufs Meer, den Pool oder die Wohnanlage und 1–2 Stellplätze. Die angezeigten Preise stammen aus der Pre-Launch-Preisliste des Bauträgers vom 22. Oktober 2026.",
+      "highlights": [
+        "176 Residenzen: 1 BR, 2 BR, 2,5 BR, 3 BR, Sunset Houses und Penthouses",
+        "Küsten-Marina in Maskat",
+        "Gemeinschaftsflächen: Pool, Gärten, Lobby, Business Lounge, Kinderspielraum, Yogastudio",
+        "Meer-, Pool- oder Anlagenblick je nach Einheit",
+        "Zahlungsplan nach Baufortschritt: 10 % bei Unterzeichnung des Kaufvertrags, 36 % bei Übergabe"
+      ]
+    },
+    "pl": {
+      "title": "Almar",
+      "summary": "176 apartamentów w nadmorskiej marinie w Maskacie; start prac w styczniu 2027, przekazanie w II kw. 2029.",
+      "description": "Almar to budynek mieszkalny (kondygnacja podziemna, parter, 10 pięter i dach) ze 176 apartamentami: mieszkania od 1 do 3 sypialni, dwupoziomowe Sunset House z własnym ogrodem oraz penthouse'y. Apartamenty mają widok na morze, basen lub osiedle oraz 1–2 miejsca parkingowe. Ceny pochodzą z cennika przedsprzedażowego dewelopera z 22 października 2026 r.",
+      "highlights": [
+        "176 apartamentów: 1 BR, 2 BR, 2,5 BR, 3 BR, Sunset House i penthouse'y",
+        "Nadmorska marina w Maskacie",
+        "Części wspólne: basen, ogrody, lobby, business lounge, sala zabaw, studio jogi",
+        "Widok na morze, basen lub osiedle zależnie od lokalu",
+        "Plan płatności powiązany z postępem budowy: 10 % przy podpisaniu umowy sprzedaży, 36 % przy przekazaniu"
+      ]
+    }
+  }
+}

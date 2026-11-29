@@ -3,20 +3,29 @@ import path from "node:path";
 import { z } from "zod";
 
 const loc = z.object({ title: z.string(), summary: z.string(), description: z.string(), highlights: z.array(z.string()) });
+const PriceRow = z.object({
+  unit: z.string(), type: z.string(), floor: z.string(), bedrooms: z.string(), view: z.string(),
+  terrace_m2: z.number().nullable(), balcony_m2: z.number().nullable(), garden_m2: z.number().nullable(), gsa_m2: z.number(),
+  price_net: z.number(), vat: z.number(), price_total: z.number(), upfront_only: z.boolean()
+});
 export const ProjectSchema = z.object({
   slug: z.string(),
   status: z.enum(["draft", "published"]),
   fictional: z.boolean().optional(),
-  developer: z.object({ name: z.string(), website: z.string().optional() }),
-  location: z.string(),
-  coordinates: z.object({ lat: z.number(), lng: z.number() }),
+    location: z.string(),
+  location_note: z.string().optional(),
+  coordinates: z.object({ lat: z.number(), lng: z.number() }).optional(),
   type: z.enum(["apartment", "villa", "townhouse"]),
   stage: z.enum(["planned", "under_construction", "completed"]),
   completion: z.string(),
   currency: z.string(),
-  units: z.array(z.object({ name: z.string(), area_m2: z.number(), price_from: z.number(), available: z.number() })),
+  vat_pct: z.number().optional(),
+  price_list_date: z.string().optional(),
+  units: z.array(z.object({ name: z.string(), area_m2: z.number(), area_max_m2: z.number().optional(), price_from: z.number(), available: z.number() })),
+  price_list: z.array(PriceRow).optional(),
+  payment_plan: z.object({ summary: z.string(), construction_start: z.string().optional(), milestones: z.array(z.object({ pct: z.number(), key: z.string(), date: z.string() })) }).optional(),
   estimate: z.object({ rental_yield_pct: z.number().nullable(), source: z.string(), as_of: z.string() }),
-  images: z.array(z.string()),
+  images: z.array(z.union([z.string(), z.object({ src: z.string(), alt: z.string() })])),
   i18n: z.object({ cs: loc, de: loc, en: loc, pl: loc })
 });
 export type Project = z.infer<typeof ProjectSchema>;
